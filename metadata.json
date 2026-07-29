@@ -1,0 +1,8 @@
+{
+  "name": "Bac+bénin.bj",
+  "description": "Plateforme d\u0027orientation universitaire complète pour les nouveaux bacheliers du Bénin (UAC, UP, UNA, UNSTIM).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
